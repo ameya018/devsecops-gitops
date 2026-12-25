@@ -15,7 +15,7 @@ spec:
     spec:
       containers:
         - name: node-app
-          image: ameya318/devsecops-node-app:10
+          image: ameya318/devsecops-node-app:11
           imagePullPolicy: Always
           ports:
             - containerPort: 3000
